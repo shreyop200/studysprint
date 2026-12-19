@@ -48,9 +48,9 @@ Instead of only recording how long you studied, StudySprint also tracks your con
 </p>
 
 <p align="center">
-  <img src="docs/mobile.png" alt="StudySprint responsive mobile interface" width="420" />
+  <img src="docs/combined-image.png" alt="StudySprint Personalized Onboarding" width="420" />
   <br />
-  <em>Responsive layout · StudySprint on mobile</em>
+  <em>Onboarding · Personalized Onboarding for each user</em>
 </p>
 
 ## Features
