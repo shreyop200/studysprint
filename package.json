@@ -1,0 +1,12 @@
+{
+  "name": "studysprint",
+  "version": "1.0.0",
+  "description": "Personal study tracker that runs entirely in the browser",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "node --test tests/logic.test.js"
+  },
+  "license": "MIT"
+}
